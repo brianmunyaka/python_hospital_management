@@ -1,0 +1,11 @@
+[
+  {
+    "user_id": "D1",
+    "name": "Dr. Smith",
+    "address": "Address",
+    "mobile": "111111",
+    "specialization": "Cardiology",
+    "assigned_patients": [],
+    "appointments": []
+  }
+]

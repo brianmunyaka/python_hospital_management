@@ -1,0 +1,52 @@
+[
+  {
+    "user_id": "doc1",
+    "name": "Dr. Smith",
+    "address": "456 Oak St",
+    "mobile": "555-9876",
+    "specialization": "Cardiology",
+    "assigned_patients": [
+      "pat1",
+      "pat7"
+    ],
+    "appointments": [
+      {
+        "date": "2023-11-15",
+        "patient": "pat1",
+        "reason": "Heart checkup",
+        "status": "missed"
+      },
+      {
+        "date": "2025-09-12",
+        "patient": "pat7",
+        "reason": "Fever",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "user_id": "doc2",
+    "name": "Dr. Johnson",
+    "address": "789 Pine St",
+    "mobile": "555-5432",
+    "specialization": "Pediatrics",
+    "assigned_patients": [
+      "pat2",
+      "pat3"
+    ],
+    "appointments": [
+      {
+        "date": "2023-11-16",
+        "patient": "pat2",
+        "reason": "Child vaccination",
+        "status": "completed"
+      },
+      {
+        "date": "2023-11-17",
+        "patient": "pat3",
+        "reason": "General checkup",
+        "status": "approved"
+      }
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "user_id": "pat0",
+    "name": "Sarah Williams",
+    "address": "321 Cedar St",
+    "mobile": "555-3456",
+    "symptoms": "Broken arm",
+    "age": 19,
+    "family_id": "fam3",
+    "assigned_doctor": "doc1",
+    "appointment_status": "completed",
+    "admission_status": "discharged",
+    "appointments": [
+      {
+        "date": "2023-10-20",
+        "reason": "Arm fracture",
+        "status": "completed",
+        "doctor": "doc1"
+      }
+    ],
+    "discharge_date": "2023-11-05"
+  },
+  {
+    "user_id": "1",
+    "name": "Roy",
+    "address": "Kenya",
+    "mobile": "254710914191",
+    "symptoms": "Fever",
+    "age": 32,
+    "family_id": null,
+    "assigned_doctor": null,
+    "appointment_status": "pending",
+    "admission_status": "pending",
+    "appointments": [],
+    "medical_records": [
+      {
+        "doctor": "doc1",
+        "date": "2025-09-05",
+        "diagnosis": "Fever",
+        "treatment": "Medicine"
+      }
+    ],
+    "prescriptions": [],
+    "bills": [],
+    "discharge_date": "2025-09-05"
+  }
+]

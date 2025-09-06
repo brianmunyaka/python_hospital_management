@@ -1,0 +1,5 @@
+HOW TO RUN TEST
+
+navigate inside the test folder and run this command
+
+python -m unittest TestHospitalManagementSystem

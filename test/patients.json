@@ -1,0 +1,18 @@
+[
+  {
+    "user_id": "P1",
+    "name": "John Updated",
+    "address": "Address",
+    "mobile": "222222",
+    "symptoms": "Cough",
+    "age": 31,
+    "family_id": null,
+    "assigned_doctor": null,
+    "appointment_status": "pending",
+    "admission_status": "pending",
+    "appointments": [],
+    "medical_records": [],
+    "prescriptions": [],
+    "bills": []
+  }
+]

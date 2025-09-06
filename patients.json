@@ -1,0 +1,94 @@
+[
+  {
+    "user_id": "pat1",
+    "name": "John Doe",
+    "address": "123 Main St",
+    "mobile": "555-1234",
+    "symptoms": "Chest pain and shortness of breath",
+    "age": 45,
+    "family_id": "fam1",
+    "assigned_doctor": "doc1",
+    "appointment_status": "cancelled",
+    "admission_status": "pending",
+    "appointments": [
+      {
+        "date": "2023-11-15",
+        "reason": "Heart checkup",
+        "status": "cancelled",
+        "doctor": "doc1"
+      }
+    ],
+    "medical_records": [],
+    "prescriptions": [],
+    "bills": []
+  },
+  {
+    "user_id": "pat2",
+    "name": "Jane Smith",
+    "address": "456 Elm St",
+    "mobile": "555-5678",
+    "symptoms": "Fever and cough",
+    "age": 32,
+    "family_id": "fam2",
+    "assigned_doctor": "doc2",
+    "appointment_status": "completed",
+    "admission_status": "admitted",
+    "appointments": [
+      {
+        "date": "2023-11-16",
+        "reason": "Child vaccination",
+        "status": "completed",
+        "doctor": "doc2"
+      }
+    ],
+    "medical_records": [],
+    "prescriptions": [],
+    "bills": []
+  },
+  {
+    "user_id": "pat3",
+    "name": "Robert Johnson",
+    "address": "789 Oak St",
+    "mobile": "555-9012",
+    "symptoms": "Headache and dizziness",
+    "age": 28,
+    "family_id": null,
+    "assigned_doctor": "doc2",
+    "appointment_status": "approved",
+    "admission_status": "pending",
+    "appointments": [
+      {
+        "date": "2023-11-17",
+        "reason": "General checkup",
+        "status": "approved",
+        "doctor": "doc2"
+      }
+    ],
+    "medical_records": [],
+    "prescriptions": [],
+    "bills": []
+  },
+  {
+    "user_id": "pat7",
+    "name": "Roy",
+    "address": "kimathi",
+    "mobile": "1234567890",
+    "symptoms": "Fever",
+    "age": 23,
+    "family_id": null,
+    "assigned_doctor": "doc1",
+    "appointment_status": "approved",
+    "admission_status": "pending",
+    "appointments": [
+      {
+        "date": "2025-09-12",
+        "reason": "Fever",
+        "status": "approved",
+        "doctor": "doc1"
+      }
+    ],
+    "medical_records": [],
+    "prescriptions": [],
+    "bills": []
+  }
+]

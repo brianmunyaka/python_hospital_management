@@ -1,0 +1,9 @@
+[
+  {
+    "user_id": "admin1",
+    "name": "Admin User",
+    "address": "HQ",
+    "mobile": "999999",
+    "password": "admin123"
+  }
+]

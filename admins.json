@@ -1,0 +1,16 @@
+[
+  {
+    "user_id": "admin1",
+    "name": "System Administrator",
+    "address": "Hospital Address",
+    "mobile": "1234567890",
+    "password": "admin123"
+  },
+  {
+    "user_id": "admin2",
+    "name": "admin 2",
+    "address": "Here and there",
+    "mobile": "1234567890",
+    "password": "admin234"
+  }
+]
